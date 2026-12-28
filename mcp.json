@@ -1,0 +1,52 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/mcp.schema.json",
+  "mcpServers": {
+    "cinereality": {
+      "type": "stdio",
+      "command": "uv",
+      "args": [
+        "run",
+        "--project",
+        "${PLUGIN_ROOT}",
+        "python",
+        "${PLUGIN_ROOT}/mcp_server/server.py"
+      ],
+      "env": {
+        "PYTHONUNBUFFERED": "1",
+        "CINEREALITY_MAX_USD_PER_SHOT": "2.00",
+        "CINEREALITY_LOG_STREAM": "stderr"
+      },
+      "extensions": {
+        "com.google.antigravity": {
+          "timeoutSeconds": 900,
+          "tools": {
+            "preflight_environment": {
+              "eager": true
+            },
+            "compile_shotspec": {
+              "eager": false
+            },
+            "run_physics_fracture": {
+              "eager": false
+            },
+            "render_spectral_pass": {
+              "eager": false
+            },
+            "synthesize_modal_audio": {
+              "eager": false
+            },
+            "composite_and_master": {
+              "eager": false
+            },
+            "audit_physical_realism": {
+              "eager": false
+            },
+            "run_full_cinereality_shot": {
+              "eager": false
+            }
+          }
+        }
+      }
+    }
+  }
+}

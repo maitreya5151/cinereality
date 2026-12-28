@@ -1,0 +1,87 @@
+{
+  "skill": "cinereality",
+  "version": "1.0.0",
+  "target_precision": 0.9,
+  "cases": [
+    {
+      "prompt": "Make a hyperrealistic slow-motion video of a glass falling off a table and shattering",
+      "should_trigger": true
+    },
+    {
+      "prompt": "/cinereality crystal wine glass shattering on dark slate tiles at 1000 fps",
+      "should_trigger": true
+    },
+    {
+      "prompt": "Generate a photorealistic physics video with real caustics and modal fracture sound",
+      "should_trigger": true
+    },
+    {
+      "prompt": "Create a cinematic 4K render of tempered glass breaking on concrete with ACES 2.0",
+      "should_trigger": true
+    },
+    {
+      "prompt": "Use Genesis World and Mitsuba spectral rendering to animate a glass tipping off a walnut desk",
+      "should_trigger": true
+    },
+    {
+      "prompt": "Run preflight to check my GPU and Modal budget for a photorealistic shatter video",
+      "should_trigger": true
+    },
+    {
+      "prompt": "Simulate brittle impact physics and render a real-life video of a tumbler breaking",
+      "should_trigger": true
+    },
+    {
+      "prompt": "Build a Phantom Flex4K slow-motion glass breaking shot with synchronized shard audio",
+      "should_trigger": true
+    },
+    {
+      "prompt": "Render a physically accurate breaking glass animation with emerald Beer-Lambert edges",
+      "should_trigger": true
+    },
+    {
+      "prompt": "Audit my shattering glass video with Cosmos-Reason2 for gravity and fracture continuity",
+      "should_trigger": true
+    },
+    {
+      "prompt": "Write a Python script to scrape product prices from an e-commerce website",
+      "should_trigger": false
+    },
+    {
+      "prompt": "Fix a TypeScript compiler error in my React navigation bar component",
+      "should_trigger": false
+    },
+    {
+      "prompt": "Summarize this quarterly earnings PDF into five bullet points",
+      "should_trigger": false
+    },
+    {
+      "prompt": "Design a minimalist SVG logo for a coffee shop",
+      "should_trigger": false
+    },
+    {
+      "prompt": "Help me optimize a PostgreSQL index for faster user login queries",
+      "should_trigger": false
+    },
+    {
+      "prompt": "Translate this marketing email from English into Spanish",
+      "should_trigger": false
+    },
+    {
+      "prompt": "Create a Dockerfile for a FastAPI microservice with Redis",
+      "should_trigger": false
+    },
+    {
+      "prompt": "Explain the difference between TCP and UDP networking",
+      "should_trigger": false
+    },
+    {
+      "prompt": "Generate a static Instagram carousel caption for a skincare launch",
+      "should_trigger": false
+    },
+    {
+      "prompt": "Refactor this unit test file to use pytest fixtures",
+      "should_trigger": false
+    }
+  ]
+}

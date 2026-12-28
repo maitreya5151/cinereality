@@ -1,0 +1,29 @@
+{
+  "name": "lead_crystal",
+  "display_name": "24% PbO Lead Crystal Glass",
+  "density_kg_m3": 3100.0,
+  "E_pa": 61000000000.0,
+  "nu": 0.23,
+  "K_Ic": 650000.0,
+  "tensile_strength_pa": 45000000.0,
+  "dispersion_rubin": {
+    "c0": 1.548,
+    "c2": -0.0042,
+    "cm2": 0.00685,
+    "abbe_vd": 46.5
+  },
+  "absorption_m_inv": {
+    "r": 2.5,
+    "g": 1.0,
+    "b": 1.8
+  },
+  "rayleigh_damping": {
+    "alpha": 0.6,
+    "beta": 7e-08
+  },
+  "fracture_pattern": {
+    "n_radial": 14,
+    "n_rings": 7,
+    "min_shard_vol_m3": 4e-10
+  }
+}

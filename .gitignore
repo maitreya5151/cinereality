@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+workspace/
+*.mp4
+*.mov
+*.exr
+*.wav
+*.npz
+.DS_Store

@@ -1,0 +1,20 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "cinereality",
+  "displayName": "CineReality Physical Cinema Engine",
+  "version": "1.0.0",
+  "description": "Physics-first photorealistic video synthesis combining Genesis World fracture mechanics, Mitsuba 3 spectral optics, Cryptomatte neural environment refinement, modal acoustics, ACES 2.0 grading, and Cosmos-Reason2 auditing.",
+  "license": "Apache-2.0",
+  "repository": "https://github.com/maitreya5151/cinereality",
+  "extensions": {
+    "com.google.antigravity": {
+      "starterPrompts": [
+        "Generate a hyper-realistic 4K slow-motion video of a soda-lime drinking glass tipping off a walnut table and shattering on dark slate tiles.",
+        "Run /cinereality preflight to inspect my local hardware and serverless Modal compute budget."
+      ],
+      "mcpApps": {
+        "previewCardUri": "ui://cinereality/shot-inspector"
+      }
+    }
+  }
+}

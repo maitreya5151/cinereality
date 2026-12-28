@@ -1,0 +1,29 @@
+{
+  "name": "tempered_glass",
+  "display_name": "Thermally Tempered Safety Glass",
+  "density_kg_m3": 2500.0,
+  "E_pa": 70000000000.0,
+  "nu": 0.22,
+  "K_Ic": 750000.0,
+  "tensile_strength_pa": 140000000.0,
+  "dispersion_rubin": {
+    "c0": 1.513,
+    "c2": -0.003169,
+    "cm2": 0.003962,
+    "abbe_vd": 63.97
+  },
+  "absorption_m_inv": {
+    "r": 9.5,
+    "g": 1.6,
+    "b": 4.2
+  },
+  "rayleigh_damping": {
+    "alpha": 1.1,
+    "beta": 1e-07
+  },
+  "fracture_pattern": {
+    "n_radial": 18,
+    "n_rings": 10,
+    "min_shard_vol_m3": 2e-10
+  }
+}

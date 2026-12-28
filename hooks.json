@@ -1,0 +1,17 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/hooks.schema.json",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "mcp(cinereality/*)",
+        "command": "uv run --project ${PLUGIN_ROOT} python ${PLUGIN_ROOT}/skills/cinereality/scripts/hook_budget_guard.py"
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "mcp(cinereality/run_physics_fracture)",
+        "command": "uv run --project ${PLUGIN_ROOT} python ${PLUGIN_ROOT}/skills/cinereality/scripts/hook_energy_check.py"
+      }
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "slate_stone_tile": {
+    "name": "slate_stone_tile",
+    "E_pa": 65000000000.0,
+    "nu": 0.22,
+    "rho": 2700.0,
+    "audio_preset": "slate",
+    "albedo_rgb": [
+      0.055,
+      0.058,
+      0.062
+    ],
+    "roughness": 0.18
+  },
+  "oak_hardwood": {
+    "name": "oak_hardwood",
+    "E_pa": 11000000000.0,
+    "nu": 0.25,
+    "rho": 750.0,
+    "audio_preset": "wood",
+    "albedo_rgb": [
+      0.16,
+      0.095,
+      0.055
+    ],
+    "roughness": 0.28
+  },
+  "concrete_slab": {
+    "name": "concrete_slab",
+    "E_pa": 35000000000.0,
+    "nu": 0.2,
+    "rho": 2400.0,
+    "audio_preset": "slate",
+    "albedo_rgb": [
+      0.22,
+      0.22,
+      0.21
+    ],
+    "roughness": 0.42
+  },
+  "marble_floor": {
+    "name": "marble_floor",
+    "E_pa": 72000000000.0,
+    "nu": 0.24,
+    "rho": 2710.0,
+    "audio_preset": "slate",
+    "albedo_rgb": [
+      0.72,
+      0.7,
+      0.67
+    ],
+    "roughness": 0.09
+  }
+}

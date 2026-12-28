@@ -15,7 +15,7 @@ from pathlib import Path
 from typing import Any
 
 import numpy as np
-import scipy.io.wavfile as wavfile
+from scipy.io import wavfile
 
 MATERIAL_AUDIO = {
     "glass": {"rho": 2500.0, "E": 70.0e9, "nu": 0.22, "alpha": 1.0, "beta": 1.0e-7},

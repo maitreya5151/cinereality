@@ -111,7 +111,7 @@ def run_preflight() -> dict[str, Any]:
 def main() -> None:
     parser = argparse.ArgumentParser(description="CineReality Hardware & Cloud Budget Preflight")
     parser.add_argument("--json", action="store_true", help="Emit machine-readable JSON")
-    args = parser.parse_args()
+    parser.parse_args()
     report = run_preflight()
     print(json.dumps(report, indent=2))
 
